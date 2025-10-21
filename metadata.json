@@ -1,0 +1,5 @@
+{
+  "name": "Copy of english day ",
+  "description": "A classic Flappy Bird game clone built with React and Tailwind CSS. The objective is to navigate the bird through pairs of pipes without colliding.",
+  "requestFramePermissions": []
+}
